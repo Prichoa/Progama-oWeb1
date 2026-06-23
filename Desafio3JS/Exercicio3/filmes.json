@@ -1,0 +1,22 @@
+[
+  {
+    "nome": "Interestelar",
+    "nota": 9.5,
+    "genero": "Ficção Científica"
+  },
+  {
+    "nome": "Vingadores: Ultimato",
+    "nota": 9.0,
+    "genero": "Ação"
+  },
+  {
+    "nome": "O Poderoso Chefão",
+    "nota": 9.8,
+    "genero": "Drama"
+  },
+  {
+    "nome": "Toy Story",
+    "nota": 8.8,
+    "genero": "Animação"
+  }
+]

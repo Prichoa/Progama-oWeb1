@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "Mouse Gamer",
+    "preco": 149.90,
+    "categoria": "Periféricos",
+    "estoque": 15
+  },
+  {
+    "nome": "Teclado Mecânico",
+    "preco": 299.90,
+    "categoria": "Periféricos",
+    "estoque": 10
+  },
+  {
+    "nome": "Monitor 24",
+    "preco": 899.90,
+    "categoria": "Monitores",
+    "estoque": 5
+  },
+  {
+    "nome": "Notebook",
+    "preco": 3499.90,
+    "categoria": "Computadores",
+    "estoque": 8
+  },
+  {
+    "nome": "Headset",
+    "preco": 199.90,
+    "categoria": "Áudio",
+    "estoque": 12
+  }
+]

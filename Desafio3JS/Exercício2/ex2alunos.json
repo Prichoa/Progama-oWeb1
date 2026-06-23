@@ -1,0 +1,44 @@
+[
+  {
+    "nome": "João Silva",
+    "idade": 20,
+    "curso": "ADS",
+    "cidade": "Porto Alegre",
+    "email": "joao@email.com"
+  },
+  {
+    "nome": "Maria Oliveira",
+    "idade": 22,
+    "curso": "Sistemas de Informação",
+    "cidade": "Canoas",
+    "email": "maria@email.com"
+  },
+  {
+    "nome": "Pedro Santos",
+    "idade": 19,
+    "curso": "Ciência da Computação",
+    "cidade": "São Leopoldo",
+    "email": "pedro@email.com"
+  },
+  {
+    "nome": "Ana Costa",
+    "idade": 21,
+    "curso": "Engenharia de Software",
+    "cidade": "Novo Hamburgo",
+    "email": "ana@email.com"
+  },
+  {
+    "nome": "Carlos Souza",
+    "idade": 23,
+    "curso": "ADS",
+    "cidade": "Sapucaia do Sul",
+    "email": "carlos@email.com"
+  },
+  {
+    "nome": "Juliana Lima",
+    "idade": 20,
+    "curso": "Ciência da Computação",
+    "cidade": "Esteio",
+    "email": "juliana@email.com"
+  }
+]

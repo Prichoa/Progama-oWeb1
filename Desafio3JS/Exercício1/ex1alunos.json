@@ -1,0 +1,32 @@
+[
+  {
+    "nome": "João Silva",
+    "idade": 20,
+    "curso": "ADS"
+  },
+  {
+    "nome": "Maria Oliveira",
+    "idade": 22,
+    "curso": "Sistemas de Informação"
+  },
+  {
+    "nome": "Pedro Santos",
+    "idade": 19,
+    "curso": "Ciência da Computação"
+  },
+  {
+    "nome": "Ana Costa",
+    "idade": 21,
+    "curso": "Engenharia de Software"
+  },
+  {
+    "nome": "Carlos Souza",
+    "idade": 23,
+    "curso": "ADS"
+  },
+  {
+    "nome": "Juliana Lima",
+    "idade": 20,
+    "curso": "Ciência da Computação"
+  }
+]
